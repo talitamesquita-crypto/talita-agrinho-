@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agro Forte, Futuro Sustentável</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">Agro<span>Sustentável</span></div>
+        <nav>
+            <a href="#pilares">Potência</a>
+            <a href="#tecnologia">Tecnologia</a>
+            <a href="#equilibrio">Equilíbrio</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h1>Agro Forte, <br><span>Futuro Sustentável</span></h1>
+        <p>A união da tecnologia, da potência do agronegócio e da essência da agricultura familiar desenhando o equilíbrio com o meio ambiente.</p>
+        <button class="btn" onclick="scrollToSection('pilares')">Conectar ao Futuro</button>
+    </section>
+
+    <main class="container" id="pilares">
+        
+        <h2 class="section-title">A Força da Produção</h2>
+        <div class="grid">
+            <div class="img-box">
+                <img src="https://images.unsplash.com/photo-1592982537447-744077110b84?auto=format&fit=crop&q=80&w=600" alt="Tecnologia no Agronegócio">
+            </div>
+            <div class="text-box">
+                <h3>O Grande Agronegócio</h3>
+                <p>O agronegócio representa a potência econômica e a escala de produção global. Utilizando inteligência artificial, análise de dados via satélite e maquinários autônomos de última geração, o setor otimiza recursos para alimentar bilhões de pessoas, provando que a alta produtividade pode andar de mãos dadas com a precisão e a eficiência cibernética.</p>
+            </div>
+        </div>
+
+        <div class="grid reverse">
+            <div class="img-box">
+                <img src="https://images.unsplash.com/photo-1593113598332-cd288d649433?auto=format&fit=crop&q=80&w=600" alt="Agricultura Familiar">
+            </div>
+            <div class="text-box">
+                <h3>A Agricultura Familiar</h3>
+                <p>Responsável pela maior parte dos alimentos que chegam diretamente à mesa, a agricultura familiar traz a potência da biodiversidade e do manejo cuidadoso do solo. Hoje, integrada com biotecnologia e sistemas de irrigação automatizados de baixo custo, ela preserva as traditions locais enquanto impulsiona a sustentabilidade real na base social.</p>
+            </div>
+        </div>
+
+        <section class="tech-section" id="tecnologia">
+            <h2 class="section-title" style="margin-bottom: 20px;">Eco-Tecnologia Integrada</h2>
+            <p style="margin-bottom: 30px; color: #a78bfa;">Selecione uma inovação para visualizar como o equilíbrio é mantido.</p>
+            
+            <div class="tech-controls">
+                <button class="tech-btn active" onclick="changeTech('satelite', this)">Sensores & Satélites</button>
+                <button class="tech-btn" onclick="changeTech('bio', this)">Bioinsumos</button>
+                <button class="tech-btn" onclick="changeTech('carbono', this)">Carbono Zero</button>
+            </div>
+
+            <div class="tech-display" id="display-content">
+                <h3 style="color:#fff; margin-bottom: 10px;" id="tech-title">Sensores & Satélites</h3>
+                <p id="tech-text">Monitoramento em tempo real que evita o desperdício de água e defensivos agrícolas, aplicando recursos exatamente onde e quando a planta necessita.</p>
+            </div>
+        </section>
+
+    </main>
+
+    <footer id="equilibrio">
+        <p>&copy; 2026 AgroSustentável. Desenvolvimento Tecnológico em prol do Meio Ambiente.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
